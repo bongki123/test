@@ -1,0 +1,1061 @@
+{
+    "version": "0.4",
+    "title": "FAQ",
+    "type": "page",
+    "metadata": {
+        "template_type": "single-page",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "default"
+    },
+    "content": [
+        {
+            "id": "4fead7fb",
+            "settings": {
+                "flex_direction": "row",
+                "margin": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "25",
+                    "bottom": "0",
+                    "left": "25",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "2a0c35b0",
+                    "settings": {
+                        "content_width": "full",
+                        "background_background": "classic",
+                        "border_radius": {
+                            "unit": "px",
+                            "top": "35",
+                            "right": "35",
+                            "bottom": "35",
+                            "left": "35",
+                            "isLinked": true
+                        },
+                        "margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "50",
+                            "right": "0",
+                            "bottom": "50",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "animation": "fadeIn",
+                        "__globals__": {
+                            "background_color": "globals\/colors?id=primary"
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "7dec74d",
+                            "settings": {
+                                "title": "FAQ",
+                                "align": "center",
+                                "_animation": "fadeInDown",
+                                "_animation_delay": 500,
+                                "__globals__": {
+                                    "typography_typography": "globals\/typography?id=secondary",
+                                    "title_color": "globals\/colors?id=secondary"
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "59cd4710",
+            "settings": {
+                "flex_direction": "column",
+                "margin": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "100",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "50",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "50",
+                    "right": "50",
+                    "bottom": "50",
+                    "left": "50",
+                    "isLinked": true
+                }
+            },
+            "elements": [
+                {
+                    "id": "2c944e91",
+                    "settings": {
+                        "icon_list": [
+                            {
+                                "text": "FAQ",
+                                "selected_icon": {
+                                    "value": "fas fa-circle",
+                                    "library": "fa-solid"
+                                },
+                                "_id": "71ad98c"
+                            }
+                        ],
+                        "icon_align": "center",
+                        "icon_size": {
+                            "unit": "px",
+                            "size": 7,
+                            "sizes": []
+                        },
+                        "text_indent": {
+                            "unit": "px",
+                            "size": 3,
+                            "sizes": []
+                        },
+                        "__globals__": {
+                            "text_color": "globals\/colors?id=accent",
+                            "icon_typography_typography": "globals\/typography?id=2131857",
+                            "icon_color": "globals\/colors?id=accent"
+                        },
+                        "_flex_align_self_mobile": "center",
+                        "_animation": "fadeInDown"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "icon-list",
+                    "elType": "widget"
+                },
+                {
+                    "id": "7a823d43",
+                    "settings": {
+                        "text": "Questions & Answers",
+                        "wrap_headtext_background_background": "gradient",
+                        "wrap_headtext_background_color_stop": {
+                            "unit": "%",
+                            "size": 42,
+                            "sizes": []
+                        },
+                        "wrap_headtext_background_gradient_angle": {
+                            "unit": "deg",
+                            "size": 90,
+                            "sizes": []
+                        },
+                        "_margin": {
+                            "unit": "px",
+                            "top": "-25",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "_padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": true
+                        },
+                        "_flex_align_self": "center",
+                        "__globals__": {
+                            "wrap_head_typography_typography": "globals\/typography?id=secondary",
+                            "wrap_headtext_background_color": "globals\/colors?id=primary",
+                            "wrap_headtext_background_color_b": "globals\/colors?id=accent"
+                        },
+                        "text_align_mobile": "center",
+                        "_flex_align_self_mobile": "center",
+                        "_animation": "fadeInUp",
+                        "html_tag": "h2"
+                    },
+                    "elements": [],
+                    "isInner": false,
+                    "widgetType": "rkit_advanced_heading",
+                    "elType": "widget"
+                },
+                {
+                    "id": "d3393d8",
+                    "settings": {
+                        "items": [
+                            {
+                                "item_title": "How is it different from a regular photoshoot?",
+                                "_id": "9957c11"
+                            },
+                            {
+                                "item_title": "How long does the session take?",
+                                "_id": "3f96ce4"
+                            },
+                            {
+                                "item_title": "Can I suggest my own theme or location?",
+                                "_id": "346671b"
+                            },
+                            {
+                                "item_title": "How many photos will I get?",
+                                "_id": "7ac4f4c"
+                            }
+                        ],
+                        "accordion_item_title_position_horizontal": "stretch",
+                        "accordion_item_title_icon_position": "end",
+                        "accordion_item_title_icon": {
+                            "value": "jki jki-down-arrow1-light",
+                            "library": "jkiticon"
+                        },
+                        "accordion_item_title_icon_active": {
+                            "value": "icon icon-up-arrow1",
+                            "library": "ekiticons"
+                        },
+                        "accordion_item_title_space_between": {
+                            "unit": "px",
+                            "size": 20,
+                            "sizes": []
+                        },
+                        "accordion_border_normal_border": "solid",
+                        "accordion_border_normal_width": {
+                            "unit": "px",
+                            "top": "1",
+                            "right": "1",
+                            "bottom": "1",
+                            "left": "1",
+                            "isLinked": true
+                        },
+                        "accordion_border_radius": {
+                            "unit": "px",
+                            "top": "15",
+                            "right": "15",
+                            "bottom": "15",
+                            "left": "15",
+                            "isLinked": true
+                        },
+                        "accordion_padding": {
+                            "unit": "px",
+                            "top": "18",
+                            "right": "18",
+                            "bottom": "18",
+                            "left": "18",
+                            "isLinked": true
+                        },
+                        "_padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": true
+                        },
+                        "__globals__": {
+                            "title_typography_typography": "globals\/typography?id=d2d0d49",
+                            "accordion_border_normal_color": "globals\/colors?id=primary",
+                            "normal_title_color": "globals\/colors?id=primary",
+                            "hover_title_color": "globals\/colors?id=primary",
+                            "active_title_color": "globals\/colors?id=primary"
+                        },
+                        "_animation": "fadeInUp"
+                    },
+                    "elements": [
+                        {
+                            "id": "3b7be5ac",
+                            "settings": {
+                                "_title": "item #1",
+                                "content_width": "full",
+                                "border_border": "none"
+                            },
+                            "elements": [
+                                {
+                                    "id": "2d2475eb",
+                                    "settings": {
+                                        "editor": "<p>Unlike casual or event photography, creative portfolio shoots are concept-based and more intentional. Every aspect \u2014 from lighting and styling to poses and backdrops \u2014 is tailored to fit your goals. You won\u2019t just get pretty photos; you\u2019ll get a set of visuals that feel like you and speak to your target audience.<\/p>",
+                                        "__globals__": {
+                                            "typography_typography": "globals\/typography?id=2131857",
+                                            "text_color": "globals\/colors?id=accent"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container",
+                            "isLocked": true
+                        },
+                        {
+                            "id": "20fe2945",
+                            "settings": {
+                                "_title": "item #1",
+                                "content_width": "full",
+                                "border_border": "none"
+                            },
+                            "elements": [
+                                {
+                                    "id": "2d201159",
+                                    "settings": {
+                                        "editor": "<p>The duration varies depending on the package, but most creative portfolio shoots last between 1 to 3 hours. This gives enough time for outfit changes, different poses, and experimenting with angles or concepts, without feeling rushed.<\/p>",
+                                        "__globals__": {
+                                            "typography_typography": "globals\/typography?id=2131857",
+                                            "text_color": "globals\/colors?id=accent"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container",
+                            "isLocked": true
+                        },
+                        {
+                            "id": "36fdd57d",
+                            "settings": {
+                                "_title": "item #1",
+                                "content_width": "full",
+                                "border_border": "none"
+                            },
+                            "elements": [
+                                {
+                                    "id": "177bb24d",
+                                    "settings": {
+                                        "editor": "<p>Absolutely. You're welcome to pitch your concept or request specific locations \u2014 whether it\u2019s outdoors, studio-based, or somewhere personal to you. If you're not sure what fits your style, we can also help develop a unique theme based on your goals.<\/p>",
+                                        "__globals__": {
+                                            "typography_typography": "globals\/typography?id=2131857",
+                                            "text_color": "globals\/colors?id=accent"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container",
+                            "isLocked": true
+                        },
+                        {
+                            "id": "372d62a1",
+                            "settings": {
+                                "_title": "item #1",
+                                "content_width": "full",
+                                "border_border": "none"
+                            },
+                            "elements": [
+                                {
+                                    "id": "3dcd03c4",
+                                    "settings": {
+                                        "editor": "<p>You\u2019ll typically receive a curated set of edited, high-resolution photos, usually around 10 to 25 images depending on the package. You\u2019ll first get unedited previews to select your favorites, and then we\u2019ll polish those for final delivery.<\/p>",
+                                        "__globals__": {
+                                            "typography_typography": "globals\/typography?id=2131857",
+                                            "text_color": "globals\/colors?id=accent"
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container",
+                            "isLocked": true
+                        }
+                    ],
+                    "isInner": false,
+                    "widgetType": "nested-accordion",
+                    "elType": "widget"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "5fe0f718",
+            "settings": {
+                "flex_direction": "column",
+                "background_background": "classic",
+                "margin": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "50",
+                    "right": "0",
+                    "bottom": "50",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "50",
+                    "right": "25",
+                    "bottom": "50",
+                    "left": "25",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_color": "globals\/colors?id=primary"
+                }
+            },
+            "elements": [
+                {
+                    "id": "33adfb1e",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "flex_direction_mobile": "column",
+                        "flex_justify_content": "space-between",
+                        "flex_align_items": "flex-end",
+                        "margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "4143cabd",
+                            "settings": {
+                                "text": "Need Any Questions?",
+                                "text_align": "",
+                                "wrap_headtext_background_background": "classic",
+                                "wrap_headtext_background_color_stop": {
+                                    "unit": "%",
+                                    "size": 42,
+                                    "sizes": []
+                                },
+                                "wrap_headtext_background_gradient_angle": {
+                                    "unit": "deg",
+                                    "size": 90,
+                                    "sizes": []
+                                },
+                                "_margin": {
+                                    "unit": "px",
+                                    "top": "-30",
+                                    "right": "0",
+                                    "bottom": "-9",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "__globals__": {
+                                    "wrap_head_typography_typography": "globals\/typography?id=secondary",
+                                    "wrap_headtext_background_color": "globals\/colors?id=secondary",
+                                    "wrap_headtext_background_color_b": "globals\/colors?id=accent"
+                                },
+                                "text_align_mobile": "center",
+                                "_flex_align_self_mobile": "center",
+                                "_animation": "fadeInUp",
+                                "_element_width": "initial",
+                                "_element_custom_width": {
+                                    "unit": "%",
+                                    "size": 40,
+                                    "sizes": []
+                                },
+                                "_element_custom_width_tablet": {
+                                    "unit": "px",
+                                    "size": 403,
+                                    "sizes": []
+                                },
+                                "html_tag": "h2"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "rkit_advanced_heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "ee63d6b",
+                            "settings": {
+                                "text": "See More",
+                                "button_text_color": "#FBF4E6",
+                                "border_border": "solid",
+                                "border_radius": {
+                                    "unit": "px",
+                                    "top": "100",
+                                    "right": "100",
+                                    "bottom": "100",
+                                    "left": "100",
+                                    "isLinked": true
+                                },
+                                "__globals__": {
+                                    "button_text_color": "globals\/colors?id=primary",
+                                    "typography_typography": "globals\/typography?id=b414b2f",
+                                    "background_color": "globals\/colors?id=secondary",
+                                    "hover_color": "globals\/colors?id=secondary",
+                                    "button_background_hover_color": "globals\/colors?id=primary",
+                                    "button_hover_border_color": "globals\/colors?id=secondary",
+                                    "border_color": "globals\/colors?id=secondary"
+                                },
+                                "border_width": {
+                                    "unit": "px",
+                                    "top": "1",
+                                    "right": "1",
+                                    "bottom": "1",
+                                    "left": "1",
+                                    "isLinked": true
+                                },
+                                "_flex_align_self_mobile": "center",
+                                "_animation": "fadeInRight"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "button",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "5ec0d0c4",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "3b1d2a7d",
+                            "settings": {
+                                "content_width": "full",
+                                "background_background": "classic",
+                                "background_image": {
+                                    "url": "https:\/\/nva.nirmanavisual.com\/nexframe\/wp-content\/uploads\/sites\/17\/2025\/06\/Portfolio-2.png",
+                                    "id": 738,
+                                    "size": "",
+                                    "alt": "",
+                                    "source": "library"
+                                },
+                                "background_position": "top center",
+                                "background_repeat": "no-repeat",
+                                "background_size": "cover",
+                                "border_radius": {
+                                    "unit": "px",
+                                    "top": "20",
+                                    "right": "20",
+                                    "bottom": "20",
+                                    "left": "20",
+                                    "isLinked": true
+                                },
+                                "margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "43f79176",
+                                    "settings": {
+                                        "space": {
+                                            "unit": "px",
+                                            "size": 334,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "spacer",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "528b8fea",
+                            "settings": {
+                                "content_width": "full",
+                                "margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "51d1b245",
+                                    "settings": {
+                                        "items": [
+                                            {
+                                                "item_title": "How is it different from a regular photoshoot?",
+                                                "_id": "9957c11"
+                                            },
+                                            {
+                                                "item_title": "How long does the session take?",
+                                                "_id": "3f96ce4"
+                                            },
+                                            {
+                                                "item_title": "Can I suggest my own theme or location?",
+                                                "_id": "346671b"
+                                            },
+                                            {
+                                                "item_title": "How many photos will I get?",
+                                                "_id": "7ac4f4c"
+                                            }
+                                        ],
+                                        "accordion_item_title_position_horizontal": "stretch",
+                                        "accordion_item_title_icon_position": "end",
+                                        "accordion_item_title_icon": {
+                                            "value": "jki jki-down-arrow1-light",
+                                            "library": "jkiticon"
+                                        },
+                                        "accordion_item_title_icon_active": {
+                                            "value": "icon icon-up-arrow1",
+                                            "library": "ekiticons"
+                                        },
+                                        "accordion_item_title_space_between": {
+                                            "unit": "px",
+                                            "size": 20,
+                                            "sizes": []
+                                        },
+                                        "accordion_border_normal_border": "solid",
+                                        "accordion_border_normal_width": {
+                                            "unit": "px",
+                                            "top": "1",
+                                            "right": "1",
+                                            "bottom": "1",
+                                            "left": "1",
+                                            "isLinked": true
+                                        },
+                                        "accordion_border_radius": {
+                                            "unit": "px",
+                                            "top": "15",
+                                            "right": "15",
+                                            "bottom": "15",
+                                            "left": "15",
+                                            "isLinked": true
+                                        },
+                                        "accordion_padding": {
+                                            "unit": "px",
+                                            "top": "18",
+                                            "right": "18",
+                                            "bottom": "18",
+                                            "left": "18",
+                                            "isLinked": true
+                                        },
+                                        "_padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": true
+                                        },
+                                        "__globals__": {
+                                            "title_typography_typography": "globals\/typography?id=d2d0d49",
+                                            "accordion_border_normal_color": "globals\/colors?id=secondary",
+                                            "normal_title_color": "globals\/colors?id=secondary",
+                                            "hover_title_color": "globals\/colors?id=secondary",
+                                            "active_title_color": "globals\/colors?id=secondary"
+                                        },
+                                        "_animation": "fadeInUp"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "3838d035",
+                                            "settings": {
+                                                "_title": "item #1",
+                                                "content_width": "full",
+                                                "border_border": "none"
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "16b9ebda",
+                                                    "settings": {
+                                                        "editor": "<p>Unlike casual or event photography, creative portfolio shoots are concept-based and more intentional. Every aspect \u2014 from lighting and styling to poses and backdrops \u2014 is tailored to fit your goals. You won\u2019t just get pretty photos; you\u2019ll get a set of visuals that feel like you and speak to your target audience.<\/p>",
+                                                        "__globals__": {
+                                                            "typography_typography": "globals\/typography?id=2131857",
+                                                            "text_color": "globals\/colors?id=accent"
+                                                        }
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "text-editor",
+                                                    "elType": "widget"
+                                                }
+                                            ],
+                                            "isInner": true,
+                                            "elType": "container",
+                                            "isLocked": true
+                                        },
+                                        {
+                                            "id": "25e38ebf",
+                                            "settings": {
+                                                "_title": "item #1",
+                                                "content_width": "full",
+                                                "border_border": "none"
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "d5fccf4",
+                                                    "settings": {
+                                                        "editor": "<p>The duration varies depending on the package, but most creative portfolio shoots last between 1 to 3 hours. This gives enough time for outfit changes, different poses, and experimenting with angles or concepts, without feeling rushed.<\/p>",
+                                                        "__globals__": {
+                                                            "typography_typography": "globals\/typography?id=2131857",
+                                                            "text_color": "globals\/colors?id=accent"
+                                                        }
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "text-editor",
+                                                    "elType": "widget"
+                                                }
+                                            ],
+                                            "isInner": true,
+                                            "elType": "container",
+                                            "isLocked": true
+                                        },
+                                        {
+                                            "id": "6c91f782",
+                                            "settings": {
+                                                "_title": "item #1",
+                                                "content_width": "full",
+                                                "border_border": "none"
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "7d4cf945",
+                                                    "settings": {
+                                                        "editor": "<p>Absolutely. You're welcome to pitch your concept or request specific locations \u2014 whether it\u2019s outdoors, studio-based, or somewhere personal to you. If you're not sure what fits your style, we can also help develop a unique theme based on your goals.<\/p>",
+                                                        "__globals__": {
+                                                            "typography_typography": "globals\/typography?id=2131857",
+                                                            "text_color": "globals\/colors?id=accent"
+                                                        }
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "text-editor",
+                                                    "elType": "widget"
+                                                }
+                                            ],
+                                            "isInner": true,
+                                            "elType": "container",
+                                            "isLocked": true
+                                        },
+                                        {
+                                            "id": "79fc457e",
+                                            "settings": {
+                                                "_title": "item #1",
+                                                "content_width": "full",
+                                                "border_border": "none"
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "7544f52",
+                                                    "settings": {
+                                                        "editor": "<p>You\u2019ll typically receive a curated set of edited, high-resolution photos, usually around 10 to 25 images depending on the package. You\u2019ll first get unedited previews to select your favorites, and then we\u2019ll polish those for final delivery.<\/p>",
+                                                        "__globals__": {
+                                                            "typography_typography": "globals\/typography?id=2131857",
+                                                            "text_color": "globals\/colors?id=accent"
+                                                        }
+                                                    },
+                                                    "elements": [],
+                                                    "isInner": false,
+                                                    "widgetType": "text-editor",
+                                                    "elType": "widget"
+                                                }
+                                            ],
+                                            "isInner": true,
+                                            "elType": "container",
+                                            "isLocked": true
+                                        }
+                                    ],
+                                    "isInner": false,
+                                    "widgetType": "nested-accordion",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "714ecd3c",
+            "settings": {
+                "flex_direction": "row",
+                "margin": {
+                    "unit": "px",
+                    "top": "100",
+                    "right": "0",
+                    "bottom": "100",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "flex_direction_tablet": "column",
+                "flex_align_items_tablet": "center",
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "25",
+                    "bottom": "0",
+                    "left": "25",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "60ece83c",
+                    "settings": {
+                        "content_width": "full",
+                        "width": {
+                            "unit": "%",
+                            "size": 100,
+                            "sizes": []
+                        },
+                        "margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "17baeca3",
+                            "settings": {
+                                "text": "Stay Inspired Through the Lens",
+                                "text_align": "left",
+                                "wrap_headtext_background_background": "gradient",
+                                "wrap_headtext_background_color_stop": {
+                                    "unit": "%",
+                                    "size": 42,
+                                    "sizes": []
+                                },
+                                "wrap_headtext_background_gradient_angle": {
+                                    "unit": "deg",
+                                    "size": 90,
+                                    "sizes": []
+                                },
+                                "_margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "__globals__": {
+                                    "wrap_head_typography_typography": "globals\/typography?id=secondary",
+                                    "wrap_headtext_background_color": "globals\/colors?id=primary",
+                                    "wrap_headtext_background_color_b": "globals\/colors?id=accent"
+                                },
+                                "_element_custom_width": {
+                                    "unit": "%",
+                                    "size": 63,
+                                    "sizes": []
+                                },
+                                "_flex_align_self": "flex-start",
+                                "text_align_tablet": "center",
+                                "_flex_align_self_tablet": "center",
+                                "_animation": "fadeInLeft",
+                                "html_tag": "h2"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "rkit_advanced_heading",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                },
+                {
+                    "id": "5587839",
+                    "settings": {
+                        "content_width": "full",
+                        "width": {
+                            "unit": "%",
+                            "size": 73,
+                            "sizes": []
+                        },
+                        "flex_justify_content": "flex-end",
+                        "margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": true
+                        },
+                        "_flex_align_self_mobile": "center",
+                        "animation": "fadeInUp"
+                    },
+                    "elements": [
+                        {
+                            "id": "5654f1f6",
+                            "settings": {
+                                "mf_form_id": "277***1750820172146",
+                                "_margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "26",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "metform",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        }
+    ],
+    "page_settings": {
+        "hide_title": "yes",
+        "background_background": "classic",
+        "__globals__": {
+            "background_color": "globals\/colors?id=secondary"
+        }
+    }
+}
